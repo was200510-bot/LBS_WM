@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Data Hiding in Images Project</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <img class="logo" src="https://upload.wikimedia.org/wikipedia/commons/3/38/Al-Mustansiriya_University_logo.png">
+
+    <h1 class="title">Data Hiding in Images Project</h1>
+    <h2 class="title sub-title">Al-Mustansiriya University — College of Engineering</h2>
+
+    <p class="description">
+        This project demonstrates how to encrypt and hide a file or text inside an image using data hiding techniques
+        (Steganography), and how to extract hidden data from the image.<br>
+        <strong>Method:</strong> Hide encrypted text or files inside images (using LSB method)
+    </p>
+
+    <!-- Hide Section -->
+    <h2 class="section-title">🔐 Hide Data Inside an Image</h2>
+
+    <div class="form-box">
+        <p class="hint">You can either select a file or enter a text below to hide it inside the image:</p>
+
+        <label>Select the file you want to hide:</label>
+        <input type="file" id="fileToHide">
+
+        <label>Or enter text to hide:</label>
+        <textarea id="textToHide" placeholder="Enter your secret text here..."></textarea>
+
+        <label>Select the original image:</label>
+        <input type="file" id="mainImage" accept="image/*">
+
+        <button class="btn" onclick="encryptData()">Encrypt & Hide</button>
+        <p id="saveHint" class="hint"></p>
+    </div>
+
+    <!-- Extract Section -->
+    <h2 class="section-title">🔓 Extract Hidden Data</h2>
+
+    <div class="form-box">
+        <label>Select the image containing hidden data:</label>
+        <input type="file" id="encodedImage" accept="image/*">
+
+        <button class="btn" onclick="extractData()">Extract Data</button>
+        <p id="extractedOutput" class="hint"></p>
+    </div>
+
+    <div class="footer">
+        <p><strong>Prepared by Students:</strong></p>
+        <p>Wasq Ibrahim Mohammed</p>
+        <p>Maryam Qusay Mahdi</p>
+
+        <br>
+
+        <p><strong>Supervised by:</strong></p>
+        <p>Dr. Rana Riyadh</p>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
